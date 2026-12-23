@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Daniel Maurizi 👋
 
-<!--
-**Daaniel12/Daaniel12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About me
 
-Here are some ideas to get you started:
+I hold a Bachelor's degree in Electronic Engineering
+and I am currently pursuing my Master's degree
+at the University of Rome Tor Vergata.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Areas of interest
+
+- Digital Electronics
+- FPGA Development
+- Digital Hardware Design
+- Embedded Systems
+- Hardware Description Languages
+
+## 📂 Projects
+
+This profile is dedicated to my academic and personal
+engineering projects.
+
+## 🤝 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/daniel-maurizi-60536b322/)
